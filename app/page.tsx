@@ -92,7 +92,9 @@ function Navbar() {
         </a>
       </div>
       <a
-        href="#"
+        href="https://github.com/anshulhq/Intervu-AI"
+        target="_blank"
+        rel="noopener noreferrer"
         className="flex items-center gap-2 border border-zinc-700 text-zinc-300 px-5 py-2 rounded-full text-sm font-semibold hover:border-zinc-500 hover:text-white transition-colors duration-200"
       >
         <GithubIcon className="w-4 h-4" />
@@ -156,14 +158,18 @@ function HeroSection() {
 
       <div className="flex flex-col sm:flex-row gap-4 justify-center items-center animate-fade-up-d4">
         <a
-          href="#"
+          href="https://github.com/user-attachments/assets/01a396c0-d9c2-4ec7-af7f-8c7209b9392c"
+          target="_blank"
+          rel="noopener noreferrer"
           className="group px-8 py-4 bg-emerald-500 text-black rounded-full font-bold text-base transition-all duration-200 hover:bg-emerald-400 active:scale-95 shadow-lg shadow-emerald-500/25 flex items-center gap-2"
         >
           <Play className="w-4 h-4" />
           Watch Demo Video
         </a>
         <a
-          href="#"
+          href="https://github.com/anshulhq/Intervu-AI"
+          target="_blank"
+          rel="noopener noreferrer"
           className="group px-8 py-4 border border-zinc-700 text-zinc-300 rounded-full font-bold text-base transition-all duration-200 hover:border-zinc-500 hover:text-white hover:bg-zinc-900/50 active:scale-95 flex items-center gap-2"
         >
           <GithubIcon className="w-4 h-4" />
@@ -226,7 +232,7 @@ function SetupSection() {
               1. Clone & Install
             </h3>
             <CodeBlock title="Terminal">
-              {`git clone https://github.com/your-username/intervu-ai.git
+              {`git clone https://github.com/anshulhq/Intervu-AI.git
 cd intervu-ai
 
 # Install backend dependencies
@@ -733,7 +739,9 @@ function CTASection() {
             <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-200" />
           </a>
           <a
-            href="#"
+            href="https://github.com/anshulhq/Intervu-AI"
+            target="_blank"
+            rel="noopener noreferrer"
             className="group inline-flex items-center gap-2 px-8 py-5 border border-zinc-700 text-zinc-300 rounded-full font-semibold text-base transition-all duration-200 hover:border-zinc-500 hover:text-white"
           >
             <GithubIcon className="w-5 h-5" />
@@ -777,7 +785,9 @@ function Footer() {
             Architecture
           </a>
           <a
-            href="#"
+            href="https://github.com/anshulhq/Intervu-AI"
+            target="_blank"
+            rel="noopener noreferrer"
             className="hover:text-zinc-400 transition-colors duration-200"
           >
             GitHub
