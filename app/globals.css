@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-sora), system-ui, sans-serif;
+  --font-body: var(--font-jakarta), system-ui, sans-serif;
+
+  --animate-fade-up: fade-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+  --animate-fade-up-d1: fade-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.1s both;
+  --animate-fade-up-d2: fade-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.2s both;
+  --animate-fade-up-d3: fade-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.3s both;
+  --animate-fade-up-d4: fade-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.4s both;
+  --animate-fade-up-d5: fade-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.5s both;
+  --animate-pulse-slow: pulse 3s ease-in-out infinite;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@utility text-gradient {
+  background: linear-gradient(135deg, #10b981 0%, #06b6d4 50%, #8b5cf6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+@utility bg-dots {
+  background-size: 24px 24px;
+  background-image: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.06) 1px,
+    transparent 1px
+  );
+}
+
+.card-dark {
+  position: relative;
+  border-radius: 1rem;
+  border: 1px solid rgba(39, 39, 42, 0.8);
+  background-image: linear-gradient(
+    135deg,
+    rgba(24, 24, 27, 0.5) 0%,
+    rgba(9, 9, 11, 0.5) 100%
+  );
+  padding: 2rem;
+  transition: all 0.3s;
+}
+
+.card-dark:hover {
+  border-color: rgba(63, 63, 70, 0.8);
+  box-shadow: 0 0 40px -12px rgba(16, 185, 129, 0.08);
+}
+
+.glow-line::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(16, 185, 129, 0.4) 50%,
+    transparent 100%
+  );
+}
+
+body {
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+html {
+  scroll-behavior: smooth;
+}
