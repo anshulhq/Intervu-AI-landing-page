@@ -158,7 +158,7 @@ function HeroSection() {
 
       <div className="flex flex-col sm:flex-row gap-4 justify-center items-center animate-fade-up-d4">
         <a
-          href="https://github.com/user-attachments/assets/01a396c0-d9c2-4ec7-af7f-8c7209b9392c"
+          href="https://github.com/user-attachments/assets/351a2a61-1c36-4725-8165-5ca21b1f03a7"
           target="_blank"
           rel="noopener noreferrer"
           className="group px-8 py-4 bg-emerald-500 text-black rounded-full font-bold text-base transition-all duration-200 hover:bg-emerald-400 active:scale-95 shadow-lg shadow-emerald-500/25 flex items-center gap-2"
